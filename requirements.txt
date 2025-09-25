@@ -1,0 +1,14 @@
+# Core
+moondream-station==0.1.*
+moondream==0.1.*
+
+# RL & utils
+pufferlib>=0.4.0
+gymnasium==0.29.1
+numpy>=1.26
+opencv-python>=4.8
+matplotlib>=3.8
+tqdm>=4.66
+requests>=2.31
+pyyaml>=6.0
+Pillow>=10.0

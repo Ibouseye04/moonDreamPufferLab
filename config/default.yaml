@@ -1,0 +1,16 @@
+# Core config
+use_moondream: false        # flip to true when Station/Cloud is wired
+moondream_mode: "station"   # "station" | "cloud" (cloud not wired in this scaffold)
+moondream_url: "http://localhost:2020/v1"
+dataset_root: "./data/mvtec_anomaly_detection"
+subset: "transistor"
+cache_dir: "./cache"
+
+# Env
+max_steps: 6
+n_actions: 8
+img_size: 512
+
+# PPO
+total_timesteps: 200000
+hidden_size: 128
